@@ -1,6 +1,6 @@
-# research_repo_hmr
+# 単眼 Human Mesh Recovery を用いたリアルタイム映像演出システム
 
-**[プロジェクトページ（演出デモ動画）](https://gyantic.github.io/hmr-stage/)**
+[[プロジェクトページ]](https://gyantic.github.io/hmr-stage/)
 
 単眼RGB映像からのHuman Mesh Recovery（HMR）とUnreal Engine（UE）を連携させ、人物の動きに追従する映像演出を生成するシステムのリポジトリです。
 
