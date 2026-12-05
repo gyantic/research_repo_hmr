@@ -1,5 +1,7 @@
 # research_repo_hmr
 
+**[プロジェクトページ（演出デモ動画）](https://gyantic.github.io/hmr-stage/)**
+
 単眼RGB映像からのHuman Mesh Recovery（HMR）とUnreal Engine（UE）を連携させ、人物の動きに追従する映像演出を生成するシステムのリポジトリです。
 
 本リポジトリでは、**ROMP**・**SAT-HMR**・**Fast-SAM-3D-Body** の3モデルを対象に、推定精度および推論速度の比較と、量子化（bf16 / INT8）・コンパイル（`torch.compile` / TensorRT）による高速化を検証しています。推定した人体姿勢はSMPLに基づく共通形式へ変換し、UE上の人体メッシュ・衣装・仮想物体の駆動に使用します。

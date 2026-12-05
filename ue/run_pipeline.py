@@ -14,7 +14,8 @@ from source_checks import load_video_observations
 
 HERE=Path(__file__).resolve().parent
 REPO_ROOT=HERE.parent
-PACKAGE_NAMES={'normal':'Normal','rockdrop':'RockDrop','orbit':'SphereOrbit'}
+PACKAGE_NAMES={'normal':'Normal','rockdrop':'RockDrop','orbit':'SphereOrbit',
+               'multirock':'MultiRock','ballrain':'BallRain','ballpool':'BallPool'}
 SCENE_MODES=tuple(PACKAGE_NAMES)
 RESULTS_ROOT=REPO_ROOT/'results'/'ue'
 RECORDER_STARTUP_TIMEOUT_S=180

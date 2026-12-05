@@ -23,7 +23,7 @@ def package_settings(package):
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--package',required=True,help='Normal, RockDrop, or SphereOrbit package directory')
+    p.add_argument('--package',required=True,help='Package directory containing package-manifest.json')
     p.add_argument('--video',required=True,help='Input video')
     p.add_argument('--output',help='New output directory (default: results/ue/<mode>/Recordings/<timestamp>)')
     common=add_common_args(p)
